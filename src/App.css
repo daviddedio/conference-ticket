@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme{
+        /* Neutrales */
+    --color-neutral-0: hsl(0, 0%, 100%);
+    --color-neutral-300: hsl(252, 6%, 83%);
+    --color-neutral-500: hsl(245, 15%, 58%);
+    --color-neutral-700: rgba(62, 66, 96, 0.4);
+    --color-neutral-900: hsl(248, 70%, 10%);
+
+    /* Naranjas */
+    --color-porange-500: hsl(7, 88%, 67%);
+    --color-porange-700: hsl(7, 71%, 60%);
+
+    /* Gradiente para texto */
+    --gradient-text-from: hsl(7, 86%, 67%);
+    --gradient-text-to: hsl(0, 0%, 100%);
+
+}
